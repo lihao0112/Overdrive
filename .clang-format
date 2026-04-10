@@ -1,0 +1,25 @@
+# ---------- BASIC SPACING / INDENT ----------
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# ---------- BRACES LIKE C# ----------
+BreakBeforeBraces: Allman
+
+# Example:
+# void foo()
+# {
+#     ...
+# }
+
+# ---------- C#-STYLE NAMESPACE INDENT ----------
+NamespaceIndentation: All
+
+# ---------- C#-LIKE LINE LENGTH ----------
+ColumnLimit: 135
+
+# ---------- C#-LIKE SPACES ----------
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceAfterCStyleCast: true

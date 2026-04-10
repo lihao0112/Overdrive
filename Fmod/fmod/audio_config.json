@@ -1,0 +1,9 @@
+{
+  "sounds": {
+    "menu_music": "event:/Musica/Musica Menu",
+    "game_music": "event:/Musica/Musica de la partida",
+    "sfx_selection": "event:/Menus/Selecciona",
+    "sfx_confirm": "event:/Menus/Confirma",
+    "sfx_start": "event:/Efecto/Salida"
+  }
+}

@@ -1,0 +1,111 @@
+{
+    _name = (Small_1)
+    sizeX = <int>(4)
+    sizeY = <int>(3)
+    tiles = (
+        RRRR
+        R--R
+        RRRR
+    )
+}
+{
+    _name = (Small_2)
+    sizeX = <int>(5)
+    sizeY = <int>(4)
+    tiles = (
+        RRRR-
+        R--RR
+        RR--R
+        -RRRR
+    )
+}
+{
+    _name = (Small_3)
+    sizeX = <int>(6)
+    sizeY = <int>(4)
+    tiles = (
+        RRRRRR
+        R----R
+        RR-RRR
+        -RRR--
+    )
+}
+{
+    _name = (Medium_1)
+    sizeX = <int>(6)
+    sizeY = <int>(5)
+    tiles = (
+        --RRRR
+        RRR--H
+        R----H
+        RRR-HH
+        --HHH-
+    )
+}
+{
+    _name = (Medium_2)
+    sizeX = <int>(7)
+    sizeY = <int>(5)
+    tiles = (
+        ---RRR-
+        HHHH-RR
+        H-----H
+        RRR---H
+        --HHHHH
+    )
+}
+{
+    _name = (Medium_3)
+    sizeX = <int>(9)
+    sizeY = <int>(6)
+    tiles = (
+        HHHHHHHHH
+        H-------H
+        HHRRRR--H
+        -----RR-H
+        ------R-H
+        ------HHH
+    )
+}
+{
+    _name = (Large_1)
+    sizeX = <int>(9)
+    sizeY = <int>(6)
+    tiles = (
+        RHHHHHHH-
+        R------HH
+        R--RRR--R
+        RR-R-RR-R
+        -R-R--R-R
+        -RRR--RRR
+    )
+}
+{
+    _name = (Large_2)
+    sizeX = <int>(9)
+    sizeY = <int>(7)
+    tiles = (
+        RHHHHHHHH
+        R-------H
+        R----HHHH
+        RRRR-H---
+        ---R-HHHH
+        ---H----H
+        ---HHHHHH
+    )
+}
+{
+    _name = (Large_3)
+    sizeX = <int>(10)
+    sizeY = <int>(8)
+    tiles = (
+        HHHHHHHHHH
+        H--------H
+        R--------H
+        R--HHHHHHH
+        R--H------
+        R--HHHHRR-
+        RR------R-
+        -RRRRRRRR-
+    )
+}

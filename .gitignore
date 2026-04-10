@@ -1,0 +1,14 @@
+# Ignore build artifacts
+game
+obj/
+*.o
+*.exe
+*.out
+release
+*.log
+*.dll
+release.zip
+net_server/net_server
+
+# Allow .lib files in Fmod directory
+!Fmod/fmod/lib/x64/*.dll

@@ -1,0 +1,10 @@
+{
+   _name = (Screen)
+   resolutionX = <int>(1360)
+   resolutionY = <int>(765)
+   fullscreen = <bool>(true)
+   fps = <int>(30)
+   option_resolution = <int>(3)
+   option_mode = <int>(0)
+   option_fps = <int>(2)
+}

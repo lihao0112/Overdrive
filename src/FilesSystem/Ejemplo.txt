@@ -1,0 +1,11 @@
+{
+    _name = (NOMBRE_OBJETO)
+    var_0 = (Texto)
+    var_1 = <int>(0)
+    var_2 = <float>(1.5)
+    var_3 = <bool>(false)
+    var_5 = <list>(lista,de,Texto)
+    var_5 = <list,int>(1,2,3,4,5)
+    var_6 = <list,float>(1.5,2.5,3.5,4.5,5.5)
+    var_7 = <list,bool>(true,false,true)
+}

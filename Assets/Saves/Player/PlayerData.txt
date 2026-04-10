@@ -1,0 +1,7 @@
+{
+   _name = (playerData)
+   id = <int>(524115342)
+   name = (Pablo2098)
+   lobbyId = <int>(-1)
+   host = <bool>(true)
+}
